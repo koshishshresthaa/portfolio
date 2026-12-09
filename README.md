@@ -1,6 +1,6 @@
 # Simple Portfolio Website
 
-A clean, responsive, and minimal portfolio website built with HTML, CSS, and JavaScript.
+Personal portfolio of Koshish Shrestha, AI/ML Engineer.
 
 www.koshishshrestha.com.np
 
