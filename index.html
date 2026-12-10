@@ -48,6 +48,7 @@
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
             <li><a href="#certifications">Certifications</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
@@ -198,6 +199,31 @@
                     <ul class="tech-tags"><li>Python</li><li>PyTorch</li><li>TensorFlow</li><li>ML Lifecycle</li></ul>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2>Personal Projects</h2>
+        <div class="projects-grid">
+            <article class="project-card">
+                <p class="project-kicker">Agentic RAG · Legal Tech</p>
+                <h3>KaanunSathi — Nepali Legal RAG Assistant</h3>
+                <p class="project-desc">A chatbot that answers questions about Nepali law straight from the text of the acts (Labour, Passport and Election Commission Acts). An LLM router picks the relevant act, hierarchical <span class="tech">RAPTOR</span> retrieval searches chunks and multi-level summaries, and a history-aware generator answers only from the retrieved context, with sources.</p>
+                <ul class="tech-tags"><li>LangChain</li><li>RAPTOR</li><li>FastAPI</li><li>Groq</li><li>Sentence-Transformers</li><li>Next.js</li><li>Modal</li><li>Vercel</li></ul>
+                <div class="project-links">
+                    <a href="https://kaanun-sathi.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link primary">Live demo <span aria-hidden="true">↗</span></a>
+                    <a href="https://github.com/koshishshresthaa/KaanunSathi" target="_blank" rel="noopener noreferrer" class="project-link"><svg width="14" height="14" fill="currentColor" aria-hidden="true"><use href="#icon-github"/></svg> GitHub</a>
+                </div>
+            </article>
+            <article class="project-card">
+                <p class="project-kicker">NLP · Low-Resource Language</p>
+                <h3>Nepali News Classifier — Fine-tuned NepBERT</h3>
+                <p class="project-desc">Fine-tuned the NepBERT transformer on Nepali news for multi-class topic classification, reaching <strong class="metric">91.16%</strong> accuracy. Compared against classical ML and deep learning baselines, and released the model weights on Hugging Face for open community use.</p>
+                <ul class="tech-tags"><li>PyTorch</li><li>Transformers</li><li>BERT</li><li>Fine-tuning</li><li>Hugging Face</li></ul>
+                <div class="project-links">
+                    <a href="https://huggingface.co/nepBros/nepali_news_classifier" target="_blank" rel="noopener noreferrer" class="project-link primary">Hugging Face model <span aria-hidden="true">↗</span></a>
+                </div>
+            </article>
         </div>
     </section>
 

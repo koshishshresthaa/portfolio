@@ -250,7 +250,8 @@ h2 {
 .education-card,
 .experience-card,
 .publication-card,
-.skill-card {
+.skill-card,
+.project-card {
   background: var(--card-bg);
   border: 1px solid rgba(255, 255, 255, 0.07);
   border-radius: 12px;
@@ -261,7 +262,8 @@ h2 {
 .education-card:hover,
 .experience-card:hover,
 .publication-card:hover,
-.skill-card:hover {
+.skill-card:hover,
+.project-card:hover {
   border-color: rgba(52, 152, 219, 0.4);
   background-color: rgba(16, 20, 30, 0.8);
   transform: translateY(-3px);
@@ -638,6 +640,98 @@ h2 {
 
 .tech-tags li:hover {
   background: rgba(52, 152, 219, 0.2);
+  color: #ffffff;
+}
+
+/* Projects Section */
+.projects {
+  background-color: transparent;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 1.5rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.project-kicker {
+  font-family: var(--font-code);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-color);
+}
+
+.project-card h3 {
+  font-size: 1.2rem;
+  line-height: 1.35;
+  color: var(--primary-color);
+}
+
+.project-desc {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #cbd5e1;
+}
+
+.project-desc .metric {
+  color: var(--accent-color);
+  font-family: var(--font-code);
+}
+
+.project-desc .tech {
+  font-family: var(--font-code);
+  font-size: 0.85em;
+  color: #e2e8f0;
+  background: rgba(52, 152, 219, 0.12);
+  border: 1px solid rgba(52, 152, 219, 0.25);
+  border-radius: 4px;
+  padding: 0.05em 0.35em;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.5rem 0.95rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: var(--primary-color);
+  transition: var(--transition);
+}
+
+.project-link:hover {
+  border-color: var(--accent-color);
+  color: var(--accent-color);
+}
+
+.project-link.primary {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #000000;
+}
+
+.project-link.primary:hover {
+  background: var(--accent-color);
+  border-color: var(--accent-color);
   color: #ffffff;
 }
 
@@ -1031,13 +1125,15 @@ svg {
   .education-card,
   .experience-card,
   .publication-card,
-  .skill-card {
+  .skill-card,
+  .project-card {
     padding: 1.25rem;
   }
 
   .skills-grid,
   .education-grid,
-  .publications-grid {
+  .publications-grid,
+  .projects-grid {
     grid-template-columns: 1fr;
     gap: 1rem;
   }
@@ -1123,5 +1219,55 @@ svg {
 
   .logo {
     font-size: 0.95rem;
+  }
+}
+
+/* Tablets (769–900px): six links no longer fit comfortably, so use the menu button */
+@media (min-width: 769px) and (max-width: 900px) {
+  .hamburger {
+    display: block;
+  }
+
+  .hamburger.active .bar:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .hamburger.active .bar:nth-child(2) {
+    opacity: 0;
+  }
+
+  .hamburger.active .bar:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    padding: 0.5rem 0 1rem;
+    background: #050608;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+    text-align: center;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-6px);
+    transition: 0.25s;
+  }
+
+  .nav-links.active {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 0.9rem 0;
+    font-size: 1.05rem;
+    color: #e2e8f0;
   }
 }

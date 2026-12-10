@@ -73,7 +73,7 @@ function initSectionTerminal() {
                 { cmd: 'whoami' },
                 { out: [['koshish shrestha', 'c-hl'], ['  ·  ai/ml engineer', 'c-dim']] },
                 { cmd: 'ls ~/' },
-                { out: [['about/  skills/  experience/  publications/  education/  certifications/  contact/', 'c-path']] },
+                { out: [['about/  skills/  experience/  projects/  publications/  education/  certifications/  contact/', 'c-path']] },
             ],
         },
         about: {
@@ -114,6 +114,17 @@ function initSectionTerminal() {
                 { out: [['relevance    ', 'c-dim'], ['+30%', 'c-ok']] },
                 { out: [['infer. cost  ', 'c-dim'], ['-25%', 'c-ok']] },
                 { out: [['throughput   ', 'c-dim'], ['+40%', 'c-ok']] },
+            ],
+        },
+        projects: {
+            dir: '~/projects',
+            steps: [
+                { cmd: 'ls ~/projects' },
+                { out: [['kaanunsathi/   nepali-news-classifier/', 'c-path']] },
+                { cmd: 'curl -sI https://kaanun-sathi.vercel.app | head -1' },
+                { out: [['HTTP/2 200', 'c-ok']] },
+                { cmd: 'cat nepali-news-classifier/metrics.json' },
+                { out: [['{ ', 'c-dim'], ['"accuracy"', 'c-hash'], [': ', 'c-dim'], ['0.9116', 'c-ok'], [' }', 'c-dim']] },
             ],
         },
         publications: {
